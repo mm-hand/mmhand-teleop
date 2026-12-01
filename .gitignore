@@ -9,3 +9,9 @@ __pycache__/
 log.txt
 input/manus/calibrations/*.mcal
 input/mediapipe/assets/*.task
+
+# MANO hand model weights (licensed, not redistributable)
+MANO_*.pkl
+MANO_*.npz
+**/mano/models/
+**/manopth/mano/models/
